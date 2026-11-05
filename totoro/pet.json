@@ -1,0 +1,9 @@
+{
+  "id": "totoro",
+  "displayName": "Totoro",
+  "name": "Totoro",
+  "description": "A gentle forest spirit to watch over you and keep you company.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.png",
+  "license": "CC BY-NC 4.0"
+}
