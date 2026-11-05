@@ -1,0 +1,9 @@
+{
+  "id": "talia",
+  "displayName": "Talia",
+  "name": "Talia",
+  "description": "No camera today, please.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.png",
+  "license": "CC BY-NC 4.0"
+}
